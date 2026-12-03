@@ -1,0 +1,16 @@
+.page { padding-bottom: 90rpx; }
+.article-head { background: #205C4B; color: #F6F7F2; padding: 52rpx 36rpx 44rpx; }
+.article-category { display: block; color: #E5B33A; font-size: 23rpx; margin-bottom: 34rpx; }
+.article-title { display: block; max-width: 660rpx; font-size: 53rpx; line-height: 1.22; font-weight: 700; letter-spacing: -2rpx; }
+.article-summary { display: block; max-width: 600rpx; color: #D7E5D9; font-size: 26rpx; line-height: 1.65; margin-top: 25rpx; }
+.article-date { display: block; color: #C1D8C8; font-size: 21rpx; padding-top: 32rpx; margin-top: 32rpx; border-top: 1rpx solid rgba(246,247,242,.27); }
+.article-body { position: relative; padding: 45rpx 36rpx; }
+.body-marker { position: absolute; width: 7rpx; height: 64rpx; top: 48rpx; left: 36rpx; background: #E5B33A; }
+.body-label { display: block; margin-left: 24rpx; color: #205C4B; font-size: 25rpx; font-weight: 700; line-height: 64rpx; }
+.body-text { display: block; margin: 29rpx 0 52rpx; white-space: pre-line; overflow-wrap: anywhere; font-size: 29rpx; line-height: 1.85; }
+.notice { display: flex; flex-direction: column; gap: 14rpx; border-top: 2rpx solid #205C4B; padding: 26rpx 0 42rpx; color: #60766B; font-size: 24rpx; line-height: 1.65; }
+.notice text:first-child { color: #205C4B; font-weight: 700; }
+.ask-button { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 24rpx 25rpx; border-radius: 9rpx; background: #E5B33A; color: #173327; font-size: 27rpx; font-weight: 700; text-align: left; }
+.ask-button text { font-size: 34rpx; }
+.not-found { display: flex; flex-direction: column; gap: 15rpx; padding: 66rpx 36rpx; font-size: 25rpx; color: #60766B; }
+.not-found text:first-child { font-size: 34rpx; font-weight: 700; color: #173327; }
