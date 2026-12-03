@@ -1,0 +1,33 @@
+<view class="page">
+  <view class="demo-ribbon">示例知识库，非真实办事依据；请以学校官方通知为准。</view>
+  <view class="ask-head">
+    <view class="ask-sign"><text>↗</text><view class="ask-sign-line"></view></view>
+    <text class="ask-title">不确定往哪走？</text><text class="ask-title">先问问。</text>
+    <text class="ask-subtitle">提问后可点开引用资料，自己核对完整流程。</text>
+    <text class="mode-pill">{{modeText}}</text>
+  </view>
+  <view class="conversation">
+    <view wx:if="{{messages.length === 0}}" class="empty-state">
+      <text class="empty-heading">从一个具体问题开始</text>
+      <text class="empty-description">例如借书、场地预约或校园办事。没有匹配资料时，系统不会编造答案。</text>
+      <button wx:for="{{suggestions}}" wx:key="*this" class="suggestion" data-question="{{item}}" bindtap="pickSuggestion"><text>{{item}}</text><text>↗</text></button>
+    </view>
+    <view wx:for="{{messages}}" wx:for-item="message" wx:key="id" class="message {{message.role === 'user' ? 'message-user' : 'message-assistant'}}">
+      <text class="message-label">{{message.role === 'user' ? '我的问题' : message.modeLabel}}</text>
+      <text class="message-answer" selectable="true">{{message.answer}}</text>
+      <text wx:if="{{message.warning}}" class="message-warning">{{message.warning}}</text>
+      <view wx:if="{{message.references.length}}" class="references">
+        <text class="references-heading">可核对的资料</text>
+        <button wx:for="{{message.references}}" wx:for-item="source" wx:key="id" class="reference-link" data-id="{{source.id}}" bindtap="openReference"><text>{{source.title}}</text><text>↗</text></button>
+      </view>
+    </view>
+    <view wx:if="{{busy}}" class="loading-row">正在检索资料…</view><view id="tail"></view>
+  </view>
+  <view class="composer">
+    <view class="composer-inner">
+      <textarea class="question-input" value="{{question}}" bindinput="onInput" maxlength="200" auto-height="true" adjust-position="true" placeholder="问一件校园里的事…" placeholder-class="placeholder" show-confirm-bar="false" />
+      <button class="send-button" disabled="{{busy}}" bindtap="send" aria-label="发送问题">{{busy ? '…' : '发送'}}</button>
+    </view>
+    <text class="composer-note">仅供演示；答案附资料出处，不等同官方答复。</text>
+  </view>
+</view>
