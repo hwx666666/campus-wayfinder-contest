@@ -1,0 +1,22 @@
+{
+  "libVersion": "3.18.0",
+  "projectname": "%E6%A0%A1%E5%9B%AD%E9%97%AE%E8%B7%AF-%E7%A4%BA%E4%BE%8B%E6%A0%A1%E5%9B%AD",
+  "setting": {
+    "urlCheck": true,
+    "coverView": false,
+    "lazyloadPlaceholderEnable": false,
+    "skylineRenderEnable": false,
+    "preloadBackgroundData": false,
+    "autoAudits": false,
+    "showShadowRootInWxmlPanel": false,
+    "showES6CompileOption": false,
+    "compileHotReLoad": true,
+    "useGlassEaselForWxml": false,
+    "bigPackageSizeSupport": false,
+    "useApiHook": true,
+    "checkInvalidKey": true,
+    "useStaticServer": false,
+    "useLanDebug": false,
+    "ignoreDevUnusedFiles": true
+  }
+}
