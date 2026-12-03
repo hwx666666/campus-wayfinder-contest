@@ -1,0 +1,28 @@
+<view class="page">
+  <view class="demo-ribbon">示例知识库，非真实办事依据；使用前请核对学校官方通知。</view>
+  <view class="hero">
+    <view class="hero-inner">
+      <view class="sign-mark" aria-hidden="true"><view class="sign-line"></view><view class="sign-arrow">↗</view></view>
+      <text class="hero-title">校园里的事，</text><text class="hero-title">从这里问起。</text>
+      <text class="hero-description">找办事入口、查学习服务、读清流程。每个回答都标出资料出处。</text>
+      <button class="hero-button" bindtap="openAsk" hover-class="button-pressed">问一个问题 <text class="button-arrow">↗</text></button>
+    </view>
+    <view class="hero-footer"><text>问路 · 示例校园</text><text>分类查找 · 有据回答</text></view>
+  </view>
+
+  <view class="content">
+    <view class="section-header"><text class="section-title">按路标查找</text><button class="all-link" bindtap="openLibrary">全部资料 <text>↗</text></button></view>
+    <view class="wayfinding-list">
+      <button wx:for="{{categories}}" wx:key="name" class="wayfinding-item" data-category="{{item.name}}" bindtap="openCategory">
+        <view class="wayfinding-stripe"></view><view class="wayfinding-main"><text class="wayfinding-name">{{item.name}}</text><text class="wayfinding-count">{{item.count}} 条指引</text></view><text class="wayfinding-arrow">↗</text>
+      </button>
+    </view>
+
+    <view class="section-header section-space"><text class="section-title">先看看这些</text></view>
+    <view class="featured-list">
+      <button wx:for="{{featured}}" wx:key="id" class="action-line" data-id="{{item.id}}" bindtap="openArticle"><view class="featured-copy"><text class="featured-category">{{item.category}}</text><text class="featured-title">{{item.title}}</text></view><text class="action-arrow">↗</text></button>
+    </view>
+    <view class="prompt-block"><text class="prompt-label">不知道怎么问？试试</text><button wx:for="{{prompts}}" wx:key="*this" class="prompt-row" data-question="{{item}}" bindtap="quickAsk"><text>{{item}}</text><text>提问 ↗</text></button></view>
+    <text class="footer-note">所有知识为虚构示例。替换为学校核验资料后再供真实用户使用。</text>
+  </view>
+</view>
