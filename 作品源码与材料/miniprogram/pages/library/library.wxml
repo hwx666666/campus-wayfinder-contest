@@ -1,0 +1,13 @@
+<view class="page">
+  <view class="demo-ribbon">示例知识库，非真实办事依据；请以学校官方通知为准。</view>
+  <view class="library-header"><text class="library-title">资料指引</text><text class="library-subtitle">按主题找资料，也可以直接搜索。每条资料都能点开核对全文。</text></view>
+  <view class="library-content">
+    <view class="search-field"><text class="search-symbol">⌕</text><input placeholder="搜索资料标题或内容" placeholder-class="search-placeholder" bindinput="onInput" value="{{query}}" confirm-type="search" /></view>
+    <scroll-view scroll-x="true" class="category-scroll" enhanced="true" show-scrollbar="false"><view class="category-row"><button wx:for="{{categories}}" wx:key="*this" class="category {{activeCategory === item ? 'category-active' : ''}}" data-category="{{item}}" bindtap="selectCategory">{{item}}</button></view></scroll-view>
+    <view class="result-heading"><text>{{activeCategory === '全部' ? '全部资料' : activeCategory}}</text><text>{{visibleDocs.length}} 条</text></view>
+    <view wx:if="{{visibleDocs.length}}" class="result-list">
+      <button wx:for="{{visibleDocs}}" wx:key="id" class="result-row" data-id="{{item.id}}" bindtap="openArticle"><view class="result-main"><text class="result-category">{{item.category}} · {{item.updated}}</text><text class="result-title">{{item.title}}</text><text class="result-summary">{{item.summary}}</text></view><text class="result-arrow">↗</text></button>
+    </view>
+    <view wx:else="" class="empty-result"><text>暂时没有找到相关资料。</text><text>换一个关键词，或到“问问”页提问。</text><button bindtap="openAsk">去问问 ↗</button></view>
+  </view>
+</view>
