@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="demo-ribbon">示例知识库，非真实办事依据；请以学校官方通知为准。</view>
+  <view wx:if="{{doc}}">
+    <view class="article-head"><text class="article-category">{{doc.category}} / 资料原文</text><text class="article-title">{{doc.title}}</text><text class="article-summary">{{doc.summary}}</text><text class="article-date">演示资料 · {{doc.updated}}</text></view>
+    <view class="article-body"><view class="body-marker"></view><text class="body-label">资料正文</text><text class="body-text" selectable="true">{{doc.body}}</text><view class="notice"><text>核验提醒</text><text>本页是虚构校园的示例资料，不能作为真实办理依据。上线前需替换成经学校确认的内容、时间和地点。</text></view><button class="ask-button" bindtap="askFromArticle">围绕这条资料提问 <text>↗</text></button></view>
+  </view>
+  <view wx:else="" class="not-found"><text>找不到这条资料</text><text>它可能已经被移除，请返回资料指引重新选择。</text></view>
+</view>
