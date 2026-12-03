@@ -1,0 +1,26 @@
+.page { padding-bottom: 80rpx; }
+.library-header { padding: 55rpx 36rpx 48rpx; background: #205C4B; color: #F6F7F2; }
+.library-title { display: block; font-size: 62rpx; font-weight: 700; letter-spacing: -2rpx; }
+.library-subtitle { display: block; max-width: 600rpx; margin-top: 17rpx; font-size: 25rpx; color: #D7E5D9; line-height: 1.65; }
+.library-content { padding: 34rpx 36rpx; }
+.search-field { display: flex; align-items: center; background: #FFF; border: 1rpx solid #C8D3CA; border-radius: 8rpx; height: 85rpx; padding: 0 20rpx; }
+.search-symbol { font-size: 45rpx; color: #205C4B; margin-right: 14rpx; transform: rotate(-30deg); }
+.search-field input { flex: 1; font-size: 27rpx; }
+.search-placeholder { color: #89998C; }
+.category-scroll { white-space: nowrap; margin: 28rpx 0; }
+.category-row { display: flex; gap: 12rpx; width: max-content; padding-right: 24rpx; }
+.category { padding: 15rpx 25rpx; border: 1rpx solid #C8D3CA; border-radius: 50rpx; font-size: 24rpx; color: #60766B; }
+.category-active { border-color: #205C4B; background: #205C4B; color: #FFF; }
+.result-heading { display: flex; justify-content: space-between; align-items: baseline; padding: 24rpx 0 16rpx; border-bottom: 2rpx solid #205C4B; }
+.result-heading text:first-child { font-size: 32rpx; font-weight: 700; }
+.result-heading text:last-child { font-size: 23rpx; color: #60766B; }
+.result-row { display: flex; align-items: center; gap: 24rpx; width: 100%; padding: 27rpx 0; border-bottom: 1rpx solid #C8D3CA; text-align: left; }
+.result-row:active { background: #E7EDE6; }
+.result-main { flex: 1; display: flex; flex-direction: column; gap: 8rpx; }
+.result-category { font-size: 20rpx; color: #60766B; }
+.result-title { font-size: 29rpx; font-weight: 650; line-height: 1.35; }
+.result-summary { font-size: 23rpx; line-height: 1.5; color: #60766B; }
+.result-arrow { align-self: center; font-size: 35rpx; color: #205C4B; }
+.empty-result { display: flex; flex-direction: column; align-items: flex-start; gap: 15rpx; padding: 55rpx 0; color: #60766B; font-size: 26rpx; }
+.empty-result text:first-child { color: #173327; font-size: 31rpx; font-weight: 650; }
+.empty-result button { margin-top: 16rpx; color: #205C4B; font-weight: 650; }
