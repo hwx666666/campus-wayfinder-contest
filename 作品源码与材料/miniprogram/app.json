@@ -1,0 +1,25 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/ask/ask",
+    "pages/library/library",
+    "pages/article/article"
+  ],
+  "window": {
+    "navigationBarTitleText": "校园问路",
+    "navigationBarBackgroundColor": "#F6F7F2",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F6F7F2"
+  },
+  "tabBar": {
+    "color": "#60766B",
+    "selectedColor": "#205C4B",
+    "backgroundColor": "#F6F7F2",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/home/home", "text": "找服务" },
+      { "pagePath": "pages/ask/ask", "text": "问问" }
+    ]
+  },
+  "style": "v2"
+}
